@@ -1,0 +1,87 @@
+{
+ "N": 3,
+ "frames": {
+  "0": [
+   0,
+   1,
+   2
+  ],
+  "(0, 0, 0)": [
+   0,
+   1,
+   2
+  ],
+  "(0, 0, 1)": [
+   0,
+   2,
+   1
+  ],
+  "(0, 1, 0)": [
+   2,
+   1,
+   0
+  ],
+  "(0, 1, 1)": [
+   1,
+   2,
+   0
+  ],
+  "(1, 0, 0)": [
+   1,
+   0,
+   2
+  ],
+  "(1, 0, 1)": [
+   0,
+   1,
+   2
+  ],
+  "(1, 1, 0)": [
+   2,
+   0,
+   1
+  ]
+ },
+ "closure": "closed",
+ "history": [
+  30,
+  30,
+  44
+ ],
+ "sigma_is_2P": true,
+ "P_star": 44,
+ "F_star": 135,
+ "touching": 2388,
+ "P_F": 44,
+ "tight": true,
+ "claim1": {
+  "enclosures": 33,
+  "typeA": 1,
+  "typeB": 14,
+  "vacuous": 18,
+  "excused": 0,
+  "joint_live": 14,
+  "joint_dead": 0,
+  "U_fail": 0,
+  "Pr_fail": 0,
+  "enclosure_nodes": 327,
+  "limit": 0,
+  "seconds": 0
+ },
+ "certified": true,
+ "cert6_claim1": {
+  "enclosures": 33,
+  "live": 15,
+  "dead": 18,
+  "U_fail": 0,
+  "Pr_checks": 14,
+  "Pr_fail": 0,
+  "Pr_joint_dead": 0,
+  "Pr_joint_live": 14,
+  "typeA": 1,
+  "typeB": 14,
+  "limit": 0,
+  "time": 0.7879576683044434
+ },
+ "agrees_with_cert6_claim1": true
+}
