@@ -12,6 +12,11 @@ A finite certificate (closure, tightness, two-shell enclosure analysis) implies 
   independently of the published rule sets. Among 2187 homochiral frame assignments exactly 3 (one conjugacy orbit) close (Theorem B).
 * **N = 4**: canonical, D4-, Z2xZ2-, Z4-symmetric families and a lift of the 3D solution fail closure; the remaining finite problem is stated.
 
+> **This fork** (github.com/brentharts/Monotile-RN) adds the folder [`n4/`](n4/): 72 homochiral N = 4 frame assignments for which
+> C1 and C2 hold by `cert6.py` unchanged and C3 holds by a reordered run of `cert6.py`'s functions and by a port to C.
+> It is a candidate answer to the N = 4 problem below, by B. Hartshorn, J. Lockwood and T. Romanov, **not reviewed by the author**.
+> See [`n4/README.md`](n4/README.md). Nothing outside `n4/` is changed except this notice.
+
 ## Quick start (Python 3; NumPy only for figures)
 
 ```bash
